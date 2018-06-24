@@ -1,4 +1,4 @@
-一、NIO模型：
+一、BIO模型：
 ```
 /*
  * Copyright 2013-2018 Lilinfeng.
